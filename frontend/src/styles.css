@@ -1,0 +1,15 @@
+:root{
+  --bg:#0f1724;
+  --panel:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#1e90ff;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:#e6eef6}
+.app-root{display:flex;min-height:100vh}
+.dashboard{display:flex;width:100%}
+.sidebar{width:240px;background:var(--panel);padding:16px}
+.main-area{flex:1;padding:16px}
+.map-container{position:relative}
+.map-hint{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,0.5);padding:6px 8px;border-radius:4px;color:var(--muted)}
